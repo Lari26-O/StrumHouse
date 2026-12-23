@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>StrumHouse: learn guitar by playing songs</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="StrumHouse">
+<link rel="apple-touch-icon" href="data:image/png;base64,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"><link rel="icon" href="data:image/png;base64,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"><link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22StrumHouse%22%2C%22short_name%22%3A%22StrumHouse%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23faf6f0%22%2C%22theme_color%22%3A%22%23e4572e%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAACXBIWXMAAAsTAAALEwEAmpwYAAAI1UlEQVR4nO2d2W9UdRTH%2FS%2FoQukGLd1%2BbmCr4cEFE9eKSG180aDgEndU1ChuISq1%2BmREkAd90LhEE00Ul1fBuIBg9MX15Tz4AJT0sZ3kmN%2BYeuvQgfbeuXPP%2FH6fX3KSZmZ62vmez%2FnOuXNn7u8sGXdKoIEEosFZRf8DBBoIQAMBRuBwaCBwwWvAyGGgCIQDaCCgEQSHBgIJXANGDgNFIBxAAwGNIDg0EEjgGjByGCgC4QAaCGgEwaGBQALXgJHDQBEIB9BAQCMIDg0EErgGjBwGikA4gAYCGkFwaCCQwDVg5DBQBMIBNBDQCIJDA4EErgEjh4EiEA6ggYBGEBwaCCRwDRg5DBSBcAANBDSC4NBAIIFrwMhhoAiEA2ggoBGkkRz67%2Fuv0ZNv7iqH%2F5l8YeknMQE9tW%2Bnaqmk%2F61SqXwb%2BcLQT2IC2nf%2F%2F8SbJ2IaZyCfLf2iA%2FrkWxNabfn7yNfY%2BklsQE9%2FsLuqgP4%2B8jW2fgLQtgpCvmQBNMBE3yCCQ2dzBBzVln4Abawg5EsWQANM9A0ijBzZHAFHtaUfQBsrCPmSBdAAE32DCCNHNkfAUW3pB9DGCkK%2BZAE0wETfIMLIkc0RcFRb%2BgG0sYKQL1kADTDRN4gwcmRzBBzVln4Abawg5EsWQANM9A0ijBzZHAFHtaUfQBsrCPmSBdAAE32DCCNHNkfAUW3pB9DGCkK%2BZAE0wETfIMLIkc0RcFRb%2BgG0sYKQL1kADTDRN4gwcmRzBBzVln4Abawg1fLNzs7q15NP6MS6br37vA69tm%2B5Dne1aP%2BKJu1obdLO1mXln%2F1t%2Fj7%2FGP9Y%2Fzv%2Bd%2FP%2B%2F6zkA2jDBZ6ZmdH9n32qW2%2FbrH093drWsixV9PWu1Nu33Kqf7%2F%2BsnNPq861cAB1AQfzvHDt2TCdefEHdwOrUEFcLn%2FOlXS%2Fq8ePHzTzfagugG7wgv24a0mdu3qi9KztrDnJl%2BL%2Fx3C2b9LdNQwA9vvgacX3oRQr19vpeXdPZnDvIlbG2s1nfWd%2BLQ48DdE0c%2Bs8xp9vW5u%2FIZ4qt53bo72NDDf0KJ3UIHPo04hzeMKiXrmotHOa5uKxnuR65fgCgxwF6yQ7z7XUDOtLVUjjEp4wgXS16YLQ61NM4dPEvE9YKcuDaAXXt9Z%2BXFxuuo1kPjvab1U8YOewU5MfrB%2FQCg85cGed3NuuhDYMAPc4MXRVofwBoaWY%2BU6zvadW%2FbsShhYPChYG%2B5%2FyOwiFdajy4poORY5x3OU4B%2Bu3LegqHM228e3mvmZFNmKGLf8n07%2B82wtx8upMvc2cUpwG6%2BK4qGujHh9OfOPn%2Bu2%2F1pvGxwqHeMdwF0JxY2a2%2F3DCkvW1NqUGaW0WD3dPWpD9vHMShY3foJ0e6MoFUuYoE%2B5mRboCOGejj776qgyuaagp0kWAPtTeXn1M9DaFoXiojaqA%2FfPLezBCdadUb7I%2BffgCgYwV68xUX5w50vcHectUlAB0j0P57fKu7VtQN6HqB3d%2FdrqVSKXf90ubLO6IdOQ4d%2BqEmAKVdeYJ99MiR3PVLmw%2BgcyrIntdfKxToPMF%2BY%2B%2FrNQMQoBvEoR956EETQOcB9qPbHwbo2IDeuGHUFNC1BHvshg0AHRvQFw6vMQl0LcC%2BaGQtQMcG9FB%2Fr2mgs4B99mDfgrmYoQMGuqt9eUMAnQbs7o62BXMANEADNG%2FbNYZDM3K4QuqRd0R7YoWDQgfQIQHN23YOoEMCevvD24I9sfLY9kdy1y9tvrwj2pFj757dwZ763rd3T%2B76pc0H0DkV5PDhQ8F%2BOOmno0cBOjaH5uOjDocOCWi%2Fbr3ykuA%2B4L%2F16kvrph8jhzGgP9pxX3BfwfqEr2DFC3RoX5J17c164j2%2BJBst0P6%2Bp4bDuYzBs1zGIN637ebycaEZV9d65B3RA%2B1FeCKDS39z8GD5A%2FVFOPL8eHqkuxBDKBpggF6gIFys0QF0KCPH3OP81mlFu2zaeJ%2FL6SojxwINct95xW%2FfttTYtqbThCGIkWCGrtiSwm%2BdVjSki43Le9mSQgD69A7j9wFshIufD3e16NEF9iycxqGLf5mwVhC%2FD6DfOq1oaKsF27o5Ro6lNsh3owN6oUGn9q8ebLzpADqN4%2Fvxw2%2BdVjTE82fmhcYMa69wwkGh3YL4fQAtbF7vt5yr3JMQoB0HhWkbxG%2Bd5vfZLuLgb%2F77zADtTqsBb9stwe39GcWdt4zp6lXZPtC0mOjr6dbnN9%2Bof4z9u10bQLtFaQDQKUaYEydO6OTErvIlt2oN8jlD%2FfrK5Es6NTVlYuadZobOdlBgvSDz883MzOiXX3yud96%2BRQdWp9%2BJdrCvR%2B%2B6Y6t%2B9eUXOjs7Y%2Fb5Vi4OCgMoSLV8fhuIg5M7dHLdyvIB3Gjfch3ubtGBFU3a2bqsHP5nf9t1fW3lx7y8bqV%2B8%2FIO01tITAN0PA5Nvt2Zap1HMEMDtOLQOXYYDhj2K4jg0LYKQr5kATTARN8ggkNncwQc1ZZ%2BAG2sIORLFkADTPQNIowc2RwBR7WlH0AbKwj5kgXQABN9gwgjRzZHwFFt6QfQxgpCvmQBNMBE3yDCyJHNEXBUW%2FoBtLGCkC9ZAA0w0TeIMHJkcwQc1ZZ%2BAG2sIORLFkADTPQNIowc2RwBR7WlH0AbKwj5kgXQABN9gwgjRzZHwFFt6QfQxgpCvmQBNMBE3yDCyJHNEXBUW%2FoBtLGCkC9ZAL0IYE6%2BNaHVlr9vqQCSz5Z%2B0Tn03%2Fdf4y%2Fleap6pVL5PvI1tn4SG9A%2Bpvbt%2FL%2BIpVL5NvKFoZ%2FEBrQP3%2F0n39xVjlo4AfmcKf2iA5pAAwFoIJDINcChDRSBcAANBDSC4NBAIIFrwMhhoAiEA2ggoBEEhwYCCVwDRg4DRSAcQAMBjSA4NBBI4BowchgoAuEAGghoBMGhgUAC14CRw0ARCAfQQEAjCA4NBBK4BowcBopAOIAGAhpBcGggkMA1YOQwUATCATQQ0AiCQwOBBK4BI4eBIhAOoIGARhAcGggkcA0YOQwUgXAADQQ0guDQQCCBa8DIYaAIhKuZBv8AWMnQvyy8zF0AAAAASUVORK5CYII%3D%22%2C%22sizes%22%3A%22180x180%22%2C%22type%22%3A%22image%2Fpng%22%7D%5D%7D">
+<style>:root{--bg:#faf6f0;--card:#fff;--ink:#1d1a17;--mut:#736b63;--line:#e9e1d7;--acc:#e4572e;--chord:#c2410c;--soft:#fdeadf;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#141210;--card:#1f1c19;--ink:#f4efe9;--mut:#a69d93;--line:#34302b;--acc:#ff6b3d;--chord:#ff9466;--soft:#3a2218}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+#view{max-width:680px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px calc(110px + env(safe-area-inset-bottom))}
+body.insong #view{padding-bottom:calc(190px + env(safe-area-inset-bottom))}
+h1{font-size:34px;letter-spacing:-1px;margin:0;line-height:1.15}h1 em{font-style:normal;color:var(--acc)}h2{font-size:26px;letter-spacing:-.5px;margin:6px 0 2px;line-height:1.2}h3{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:18px 0 8px}
+header p,.muted{color:var(--mut);margin:4px 0 14px}a{color:inherit;text-decoration:none}
+input[type=search],input:not([type]),textarea,select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;margin-bottom:10px}
+textarea{font-family:ui-monospace,Menlo,monospace;white-space:pre}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:6px;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:12px 20px;font-weight:650}
+.btn.ghost{background:var(--soft);color:var(--chord)}.wide{width:100%;margin-top:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px}.chips button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;white-space:nowrap}.chips .on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{list-style:none;padding:0;margin:0}.list li{border-bottom:1px solid var(--line)}.list a{display:flex;gap:14px;align-items:center;padding:12px 0}.meta{flex:1;min-width:0}.meta b,.meta small{display:block}.meta small{color:var(--mut)}
+.art{width:50px;height:50px;flex:none;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:21px;color:#fff}
+.h0{background:#e4572e}.h1{background:#17807e}.h2{background:#8a4fbe}.h3{background:#c98a12}.h4{background:#2f6fb5}.h5{background:#b83b6a}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--mut)}.empty{padding:24px 0;color:var(--mut)}
+.back{display:inline-block;color:var(--chord);font-weight:600;padding:4px 0 8px}
+.title{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.icon{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:20px}.icon[aria-pressed=true]{color:var(--acc);border-color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin:12px 0}.card h3{margin-top:0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.row select{width:auto;margin:0}.row h3{margin:0}
+.sw{display:flex;align-items:center;gap:10px;font-weight:600}.sw input{position:absolute;opacity:0}.sw span{width:46px;height:28px;border-radius:99px;background:var(--line);position:relative}.sw span::after{content:'';position:absolute;width:22px;height:22px;border-radius:50%;background:#fff;top:3px;left:3px;transition:.2s}.sw input:checked+span{background:var(--acc)}.sw input:checked+span::after{left:21px}.sw input:focus-visible+span{outline:3px solid var(--acc)}
+.step{display:flex;align-items:center;gap:8px}.step button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg)}
+.note{font-weight:600;margin:8px 0}
+.chords{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 8px}.cc{flex:none;width:96px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px}.cc.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}.cc b{color:var(--chord)}
+.dg{display:block;width:100%}.gl{stroke:var(--mut);stroke-width:1}.dt{fill:var(--mut);font-size:11px}.op{fill:none;stroke:var(--mut)}.fd{fill:var(--ink)}
+.pat{display:flex;gap:4px;margin:12px 0}.pat span{flex:1;text-align:center;border-radius:12px;background:var(--bg);padding:6px 0;transition:background .05s}.pat i{display:block;font-style:normal;font-size:26px;font-weight:700;line-height:1.3}.pat small{color:var(--mut)}.pat .rest i{color:var(--mut);opacity:.5}.pat .on{background:var(--acc);color:#fff}.pat .on i,.pat .on small{color:#fff;opacity:1}
+.ly{margin:6px 0;line-height:1.25}.seg{display:inline-block;vertical-align:bottom;white-space:pre-wrap;border-radius:6px;scroll-margin:200px}.seg b{display:block;color:var(--chord);min-height:20px;padding-right:6px}.seg u{text-decoration:none;font-size:17px}.seg.on,.bars .on{background:var(--soft)}
+.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.bars span{border:1px solid var(--line);background:var(--card);border-radius:12px;text-align:center;padding:14px 2px;font-weight:700;color:var(--chord)}.bars .on{border-color:var(--acc)}
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(72px + env(safe-area-inset-bottom));width:min(656px,calc(100% - 20px));display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px;box-shadow:0 8px 30px #0003}
+.dock .btn{white-space:nowrap;padding:11px 16px}.dock label{flex:1;display:flex;align-items:center;gap:6px;font-size:13px;min-width:0}.dock input{flex:1;min-width:0;accent-color:var(--acc)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav a{flex:1;max-width:160px;text-align:center;padding:9px 0 10px;font-size:12px;font-weight:600;color:var(--mut)}nav a span{display:block;font-size:21px;line-height:1.3}nav a.on{color:var(--acc)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.chk{display:flex;gap:10px;padding:8px 0}.chk input{width:20px;height:20px;accent-color:var(--acc);flex:none}
+.now{font-size:72px;font-weight:800;text-align:center;line-height:1.2;color:var(--chord)}.tuner{text-align:center}.tuner.good{border-color:#2e9e5b}.tuner.good .now{color:#2e9e5b}
+.meter{height:10px;background:var(--line);border-radius:9px;position:relative;margin:10px 0}.meter::after{content:'';position:absolute;left:50%;top:-6px;width:2px;height:22px;background:var(--mut)}.meter i{position:absolute;left:50%;top:-5px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--acc);transition:left .12s;z-index:1}
+.strings{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.strings button{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 0;font-size:20px;font-weight:700}.strings small{display:block;font-size:11px;color:var(--mut);font-weight:400}
+.score{text-align:center;font-size:56px;font-weight:800;color:var(--acc);line-height:1.1}.score small{display:block;font-size:13px;color:var(--mut);font-weight:500}
+</style></head><body><main id="view"></main>
+<nav><a href="#/" data-t=""><span>♫</span>Songs</a><a href="#/learn" data-t="learn"><span>✎</span>Learn</a><a href="#/coach" data-t="coach"><span>◉</span>Coach</a><a href="#/tuner" data-t="tuner"><span>♪</span>Tuner</a></nav>
+<script>const STRUMS={
+ down4:{n:'Four downs',p:'D-D-D-D-',tip:'One downstroke per beat. Count 1 2 3 4.'},
+ eights:{n:'Down-up',p:'DUDUDUDU',tip:'Hand never stops: down on the number, up on the "and".'},
+ island:{n:'Island strum',p:'D-DU-UDU',tip:'Down, down-up, up-down-up. Keep the hand moving through the silent spots.'},
+ folk:{n:'Folk strum',p:'D-DUD-DU',tip:'Down, down-up, down, down-up.'},
+ rock:{n:'Rock drive',p:'D-D-DUDU',tip:'Two heavy downs, then drive the eighth notes.'},
+ reggae:{n:'Off-beat skank',p:'--U---U-',tip:'Play only the upstrokes, then mute quickly with the fretting hand.'},
+ waltz3:{n:'Waltz',p:'D-D-D-',tip:'Three beats. Make beat 1 the strongest.'},
+ waltzud:{n:'Waltz with ups',p:'D-DUDU',tip:'Down, down-up, down-up.'}
+};
+/* Public domain / traditional: full lyrics. [Chord] = 1 bar, [Chord:2] = 2 bars */
+const PD=[
+['Amazing Grace','Traditional (John Newton)','us','Hymn',1,80,3,'waltz3',[['Verse',['A[G:2]mazing grace, how [C]sweet the [G]sound','That saved a wretch like [D:2]me','I [G:2]once was lost, but [C]now am [G]found','Was [Em]blind, but [D]now I [G:2]see']]]],
+['The House of the Rising Sun','Traditional','us','Folk',2,76,3,'waltzud',[['Verse',['There [Am]is a [C]house in [D]New Or[F]leans','They [Am]call the [C]Rising [E:2]Sun','And it\'s [Am]been the [C]ruin of [D]many a poor [F]boy','And [Am]God, I [E]know I\'m [Am:2]one']]]],
+['Happy Birthday to You','Traditional (Hill sisters)','us','Party',1,90,3,'waltz3',[['Song',['Happy [C]birthday to [G]you','Happy [G]birthday to [C]you','Happy [C]birthday dear [F]friend','Happy [C]birth[G]day to [C]you']]]],
+['When the Saints Go Marching In','Traditional','us','Gospel',1,108,4,'down4',[['Chorus',['Oh, when the [C]saints go marching in','Oh, when the saints go marching [G:2]in','Oh, Lord, I [C]want to [C7]be in that [F]number','When the [C]saints go [G]marching [C:2]in']]]],
+['Oh! Susanna','Stephen Foster','us','Folk',1,100,4,'folk',[['Verse',['I [C]come from Alabama with my banjo on my [G]knee','I\'m [C]going to Louisiana, my [G]true love for to [C]see']],['Chorus',['[F:2]Oh! Susanna, oh [C]don\'t you cry for [G]me','For I [C]come from Alabama with my [G]banjo on my [C]knee']]]],
+['Home on the Range','Traditional','us','Western',2,90,3,'waltzud',[['Verse',['Oh, [C]give me a [C7]home where the [F]buffalo [Fm]roam','Where the [C]deer and the [D7]antelope [G7:2]play','Where [C]seldom is [C7]heard a dis[F]couraging [Fm]word','And the [C]skies are not [G7]cloudy all [C:2]day']]]],
+['Down in the Valley','Traditional','us','Folk',1,84,3,'waltz3',[['Verse',['Down in the [G:2]valley, the valley so [D7:2]low','Hang your head [D7:2]over, hear the wind [G:2]blow']]]],
+['He\'s Got the Whole World','Traditional spiritual','us','Gospel',1,96,4,'island',[['Verse',['He\'s got the [C:2]whole world in His hands','He\'s got the [G7:2]whole wide world in His hands','He\'s got the [C:2]whole world in His hands','He\'s got the [G7]whole world in His [C]hands']]]],
+['Silent Night','Franz Gruber','us','Christmas',1,90,3,'waltz3',[['Verse',['[C:2]Silent night, [C:2]holy night','[G7:2]All is calm, [C:2]all is bright','[F:2]Round yon virgin [C:2]mother and child','[F:2]Holy infant so [C:2]tender and mild','[G7:2]Sleep in heavenly [C:2]peace','[C]Sleep in [G7]heavenly [C:2]peace']]]],
+['Jingle Bells','James Pierpont','us','Christmas',1,110,4,'down4',[['Chorus',['[G]Jingle bells, jingle bells, [G]jingle all the way','[C]Oh what fun it [G]is to ride in a [A7]one-horse open [D7]sleigh, hey!','[G]Jingle bells, jingle bells, [G]jingle all the way','[C]Oh what fun it [G]is to ride in a [D7]one-horse open [G]sleigh']]]],
+['Auld Lang Syne','Traditional (Robert Burns)','us','Party',2,88,4,'folk',[['Verse',['Should [F]auld acquaintance [C7]be forgot','And [F]never brought to [Bb]mind?','Should [F]auld acquaintance [C7]be forgot','And [Bb]days of [C7]auld lang [F]syne?']]]],
+['Scarborough Fair','Traditional','us','Folk',2,96,3,'waltzud',[['Verse',['[Am:2]Are you going to [G]Scarborough [Am:2]Fair?','[C]Parsley, [Am]sage, rose[C]ma[D]ry and [Am:2]thyme','Re[Am]member [C]me to [C]one who lives [G:2]there','[Am]She once [G]was a [G]true love of [Am:2]mine']]]],
+['Ciranda, Cirandinha','Traditional (Brazil)','br','Kids',1,96,4,'down4',[['Verso',['Ci[C]randa, ciran[G7]dinha, vamos [G7]todos ciran[C]dar','Vamos [C]dar a meia [G7]volta, volta e [G7]meia vamos [C]dar']]]],
+['Peixe Vivo','Traditional (Brazil)','br','Folk',1,92,4,'island',[['Verso',['Como [C]pode o peixe [G7]vivo viver [G7]fora da água [C]fria?','Como [F]poderei vi[C]ver sem a [G7]tua compa[C]nhia?']]]],
+['Cai, Cai, Balão','Traditional (Brazil)','br','Kids',1,92,4,'down4',[['Verso',['[C]Cai, cai, balão, [G7]cai, cai, balão','[G7]Aqui na minha [C]mão']]]]
+];
+/* Copyrighted songs: simplified chord progressions only, no lyrics. One token = 1 bar */
+const HITS=[
+['Knockin\' on Heaven\'s Door','Bob Dylan','us','Rock',1,70,'folk',0,[['Verse','G D Am Am G D C C'],['Chorus','G D Am Am G D C C']]],
+['A Horse with No Name','America','us','Folk rock',1,120,'eights',0,[['Loop','Em D6 Em D6 Em D6 Em D6']]],
+['Stand by Me','Ben E. King','us','Soul',2,118,'island',0,[['Verse & chorus','A A F#m F#m D E A A']]],
+['Let It Be','The Beatles','us','Pop rock',2,72,'down4',0,[['Verse','C G Am F C G F C'],['Chorus','Am G F C C G F C']]],
+['Riptide','Vance Joy','us','Indie',1,102,'island',1,[['Verse','Am G C C Am G C C']]],
+['Three Little Birds','Bob Marley','us','Reggae',1,76,'reggae',0,[['Chorus','A A D A A A D A'],['Verse','A E A D A E D A']]],
+['Sweet Home Alabama','Lynyrd Skynyrd','us','Southern rock',2,98,'rock',0,[['Loop','D Cadd9 G G D Cadd9 G G']]],
+['Wonderwall','Oasis','us','Britpop',2,87,'folk',2,[['Verse','Em7 G Dsus4 A7sus4 Em7 G Dsus4 A7sus4'],['Chorus','Cadd9 Em7 G Em7 Cadd9 Em7 G Em7']]],
+['I\'m Yours','Jason Mraz','us','Pop',1,76,'island',4,[['Loop','G D Em C G D Em C']]],
+['Perfect','Ed Sheeran','us','Pop',1,63,'folk',1,[['Verse','G Em C D G Em C D']]],
+['Zombie','The Cranberries','us','Alt rock',1,84,'rock',0,[['Loop','Em C G D Em C G D']]],
+['Brown Eyed Girl','Van Morrison','us','Classic rock',2,148,'island',0,[['Verse','G C G D G C G D'],['Chorus','C D G Em C D G D']]],
+['Take Me Home, Country Roads','John Denver','us','Country',1,82,'folk',2,[['Verse','G Em D C G G'],['Chorus','G D Em C G D C G']]],
+['Bad Moon Rising','Creedence Clearwater Revival','us','Classic rock',1,178,'down4',0,[['Verse','D A G D D A G D'],['Chorus','G G D D A G D D']]],
+['Hallelujah','Leonard Cohen','us','Ballad',2,60,'waltzud',0,[['Verse','C Am C Am F G C G'],['Chorus','F F Am Am F F C G']]],
+['Pra Não Dizer que Não Falei das Flores','Geraldo Vandré','br','MPB',1,88,'down4',0,[['Loop','Em D Em Em Em D Em Em']]],
+['Asa Branca','Luiz Gonzaga','br','Forró',2,96,'folk',0,[['Verso','G C G D G C D G']]]
+];
+const LESSONS=[
+['Hold the guitar & name the strings','Sit tall with the guitar\'s waist on your right leg (flip if left-handed) and the neck angled slightly up. From thickest to thinnest the strings are E A D G B E.',['Say the string names while plucking each one','Open the Tuner tab and tune all six']],
+['Your first two chords: Em and Asus2','Press just behind the fret with your fingertips. Strum, then pick each string alone to find buzzes.',['Hold Em and check all six strings ring','Switch Em to Asus2 ten times slowly'],['Em','Asus2'],'down4'],
+['A, D and E','These three unlock hundreds of songs. Keep your thumb relaxed behind the neck.',['Learn each shape','One-minute changes: count clean switches A to D'],['A','D','E'],'down4'],
+['G, C and the anchor finger','Going between G and C, move your fingers as one shape instead of one at a time.',['Practice G to C slowly','Add Em and D'],['G','C','Em','D'],'down4'],
+['Down-up strumming','Move from the wrist and elbow like shaking water off your hand. Hold the pick loosely.',['Strum at 60 BPM without stopping','Keep moving even if a chord is late'],['Em','G'],'eights'],
+['The island strum','The most useful pattern in pop. The hand swings the whole time and only sometimes touches the strings.',['Say: down, down-up, up-down-up','Play it over G D Em C'],['G','D','Em','C'],'island'],
+['Using a capo','A capo raises the pitch so you can keep easy shapes in any key. Place it just behind the fret.',['Try Riptide with capo 1','Switch on Beginner mode on any song and see the suggested capo']],
+['Beating the F chord','Start with Fmaj7, which needs no barre. Later roll your index finger slightly onto its side.',['Play C to Fmaj7','Try the full F for one minute a day'],['C','Fmaj7','F'],'down4']
+];
+
+const NOTES=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+const FLAT={Db:'C#',Eb:'D#',Gb:'F#',Ab:'G#',Bb:'A#'};
+function parseChord(c){const m=/^([A-G][#b]?)(.*?)(\/[A-G][#b]?)?$/.exec(c);if(!m)return null;return{r:NOTES.indexOf(FLAT[m[1]]||m[1]),q:m[2],bass:m[3]?m[3].slice(1):''}}
+function transpose(c,n){const p=parseChord(c);if(!p||p.r<0)return c;const t=i=>NOTES[((i+n)%12+12)%12];return t(p.r)+p.q+(p.bass?'/'+t(NOTES.indexOf(FLAT[p.bass]||p.bass)):'')}
+/* frets low E to high E, -1 = muted */
+const OPEN={C:'x32010',A:'x02220',G:'320003',E:'022100',D:'xx0232',Am:'x02210',Em:'022000',Dm:'xx0231',A7:'x02020',B7:'x21202',C7:'x32310',D7:'xx0212',E7:'020100',G7:'320001',Am7:'x02010',Em7:'022030',Dm7:'xx0211',Bm7:'x20202',Cadd9:'x32030',Cmaj7:'x32000',Fmaj7:'xx3210',Asus2:'x02200',Asus4:'x02230',Dsus2:'xx0230',Dsus4:'xx0233',Esus4:'022200',A7sus4:'x02030',D6:'xx0202',F:'133211',Fm:'133111',Bm:'x24432','F#m':'244222',Gmaj7:'320002'};
+function shape(name){
+ const p=parseChord(name);if(!p)return null;const key=NOTES[p.r]+p.q;
+ let s=OPEN[name]||OPEN[key];
+ if(s)return[...s].map(x=>x==='x'?-1:+x);
+ const E={'':[0,2,2,1,0,0],m:[0,2,2,0,0,0],'7':[0,2,0,1,0,0],m7:[0,2,0,0,0,0],maj7:[0,-1,1,1,0,-1],sus4:[0,2,2,2,0,0]};
+ const A={'':[-1,0,2,2,2,0],m:[-1,0,2,2,1,0],'7':[-1,0,2,0,2,0],m7:[-1,0,2,0,1,0],maj7:[-1,0,2,1,2,0],sus4:[-1,0,2,2,3,0],sus2:[-1,0,2,2,0,0]};
+ const q=p.q in A?p.q:(p.q[0]==='m'&&p.q!=='maj7'?'m':'');
+ const e=(p.r-4+12)%12,a=(p.r-9+12)%12;
+ const useE=E[q]&&(e<=a||!A[q]);const base=useE?E[q]:A[q],off=useE?e:a;
+ return base.map(f=>f<0?-1:f+off);
+}
+const TUNING=[40,45,50,55,59,64];
+const midiHz=m=>440*Math.pow(2,(m-69)/12);
+const EASY={C:1,A:1,G:1,E:1,D:1,Am:1,Em:1,Dm:1.5,A7:1,D7:1,E7:1,G7:1.3,C7:1.8,B7:2,Am7:1,Em7:1,Dm7:1.5,Cadd9:1.2,Cmaj7:1,Fmaj7:2,Asus2:1,Asus4:1.2,Dsus2:1.2,Dsus4:1.3,A7sus4:1.2,D6:1,Bm7:2.5};
+function easyName(c){
+ if(EASY[c])return c;const p=parseChord(c);if(!p)return c;const r=NOTES[p.r];
+ const simple=r+(p.q.startsWith('m')&&!p.q.startsWith('maj')?'m':'');
+ if(simple==='F')return'Fmaj7';if(simple==='Bm')return'Bm7';return simple;
+}
+/* Find the capo position giving the easiest shapes while sounding in the same key */
+function beginnerPlan(chords,capo){
+ let best=null;
+ for(let c=0;c<=7;c++){
+  const sh=chords.map(x=>easyName(transpose(x,capo-c)));
+  const score=sh.reduce((s,x)=>s+(EASY[x]||8),0)/sh.length+c*0.08+(c===capo?-0.1:0);
+  if(!best||score<best.score)best={capo:c,shift:capo-c,score};
+ }
+ return best;
+}
+
+/* On-device listening: strum onsets, chord recognition, pitch. No server, no account. */
+function fft(re,im){
+ const n=re.length;
+ for(let i=1,j=0;i<n;i++){let b=n>>1;for(;j&b;b>>=1)j^=b;j|=b;if(i<j){let t=re[i];re[i]=re[j];re[j]=t;t=im[i];im[i]=im[j];im[j]=t}}
+ for(let len=2;len<=n;len<<=1){const a=-2*Math.PI/len,wr=Math.cos(a),wi=Math.sin(a);
+  for(let i=0;i<n;i+=len){let cr=1,ci=0;for(let k=0;k<len/2;k++){const u=i+k,v=u+len/2,xr=re[v]*cr-im[v]*ci,xi=re[v]*ci+im[v]*cr;re[v]=re[u]-xr;im[v]=im[u]-xi;re[u]+=xr;im[u]+=xi;const t=cr*wr-ci*wi;ci=cr*wi+ci*wr;cr=t}}}
+}
+function spectrum(x,start,n){
+ const re=new Float32Array(n),im=new Float32Array(n);
+ for(let i=0;i<n;i++)re[i]=(x[start+i]||0)*(0.5-0.5*Math.cos(2*Math.PI*i/n));
+ fft(re,im);const m=new Float32Array(n/2);for(let i=0;i<n/2;i++)m[i]=Math.hypot(re[i],im[i]);return m;
+}
+function onsets(x,sr){
+ const N=1024,H=256,flux=[],level=[];let prev=null;
+ for(let s=0;s+N<=x.length;s+=H){
+  const m=spectrum(x,s,N);let f=0;for(let i=2;i<m.length;i++){const v=Math.log(1+10*m[i]);if(prev)f+=Math.max(0,v-prev[i]);m[i]=v}
+  prev=m;flux.push(f);let e=0;for(let i=s;i<s+N;i++)e+=x[i]*x[i];level.push(Math.sqrt(e/N));
+ }
+ const max=Math.max(...flux,1e-9),loud=Math.max(...level,1e-9),out=[];
+ for(let i=1;i<flux.length-1;i++){
+  const a=Math.max(0,i-15),b=Math.min(flux.length,i+15);const loc=flux.slice(a,b).sort((p,q)=>p-q)[(b-a)>>1];
+  if(flux[i]>flux[i-1]&&flux[i]>=flux[i+1]&&flux[i]>loc*1.5+max*0.08&&level[Math.min(i+2,level.length-1)]>loud*0.08&&level[i]>0.004){
+   const t=(i*H+N*0.75)/sr;if(!out.length||t-out[out.length-1]>0.11)out.push(t);
+  }
+ }
+ return out;
+}
+function chroma(x,sr,t0,t1){
+ const N=8192,c=new Array(12).fill(0);const a=Math.floor(t0*sr),b=Math.floor(t1*sr);
+ for(let s=a;s<Math.max(a+1,b-N);s+=N/2){const m=spectrum(x,s,N);
+  for(let i=2;i<m.length-1;i++){const f=i*sr/N;if(f<75||f>1000)continue;if(m[i]<m[i-1]||m[i]<m[i+1])continue;
+   const midi=69+12*Math.log2(f/440);c[((Math.round(midi)%12)+12)%12]+=m[i]}}
+ return c;
+}
+function chordScore(c,name){
+ const p=parseChord(name);if(!p)return 0;const q=p.q;
+ let iv=q.startsWith('maj7')?[0,4,7,11]:q.startsWith('m')?[0,3,7]:[0,4,7];
+ if(q.includes('sus4'))iv=[0,5,7];else if(q.includes('sus2'))iv=[0,2,7];
+ if(q==='7'||q==='m7'||q==='7sus4')iv=iv.concat(10);
+ const set=iv.map(i=>(p.r+i)%12);let dot=0,nc=0;
+ for(let i=0;i<12;i++){const v=Math.sqrt(c[i]);nc+=v*v;if(set.includes(i))dot+=v*(i===p.r?1.2:1)}
+ return nc?dot/Math.sqrt(nc*(set.length+0.44)):0;
+}
+function bestChord(c){let b=null;for(const r of NOTES)for(const q of['','m']){const s=chordScore(c,r+q);if(!b||s>b.s)b={name:r+q,s}}return b}
+/* expected: [{t,dir}] in seconds from recording start; bars: [{t0,t1,chord}] (chord as it sounds) */
+function gradeTake(x,sr,expected,bars){
+ const found=onsets(x,sr);if(found.length<3)return{silent:true};
+ const slot=expected.length>1?Math.min(...expected.slice(1).map((e,i)=>e.t-expected[i].t)):0.5;
+ const win=Math.min(0.17,slot*0.48);
+ /* remove the constant device delay, then score steadiness */
+ let lag=0,bestN=-1;
+ for(let l=-0.12;l<=0.3;l+=0.01){const n=expected.reduce((s,e)=>{const d=Math.min(...found.map(o=>Math.abs(o-l-e.t)));return s+Math.max(0,1-d/win)},0)-Math.abs(l)*0.01;if(n>bestN){bestN=n;lag=l}}
+ const used=new Set(),off=[];let hit=0;
+ for(const e of expected){let j=-1,d=win;found.forEach((o,i)=>{const dd=Math.abs(o-lag-e.t);if(!used.has(i)&&dd<d){d=dd;j=i}});if(j>=0){used.add(j);hit++;off.push(found[j]-lag-e.t)}}
+ const mean=off.reduce((a,b)=>a+b,0)/(off.length||1);
+ const jitter=Math.sqrt(off.reduce((a,b)=>a+(b-mean)**2,0)/(off.length||1));
+ const half=off.length>>1,av=a=>a.reduce((p,q)=>p+q,0)/(a.length||1),drift=av(off.slice(half))-av(off.slice(0,half));
+ const chords={};
+ for(const b of bars){const c=chroma(x,sr,b.t0+lag+0.08,b.t1+lag);if(!c.some(v=>v>0))continue;
+  const want=chordScore(c,b.chord),got=bestChord(c);const ok=want>=got.s-0.06&&want>0.6;
+  const k=b.chord;chords[k]=chords[k]||{ok:0,total:0,heard:{}};chords[k].total++;if(ok)chords[k].ok++;else chords[k].heard[got.name]=(chords[k].heard[got.name]||0)+1}
+ return{hit,total:expected.length,extra:found.length-used.size,jitter,drift,chords};
+}
+function pitch(buf,sr){
+ let rms=0;for(const v of buf)rms+=v*v;if(Math.sqrt(rms/buf.length)<0.008)return 0;
+ const max=Math.floor(sr/60),min=Math.floor(sr/500),W=buf.length-max,d=new Float32Array(max+1);let sum=0;const n=new Float32Array(max+1);n[0]=1;
+ for(let tau=1;tau<=max;tau++){let s=0;for(let i=0;i<W;i++){const q=buf[i]-buf[i+tau];s+=q*q}d[tau]=s;sum+=s;n[tau]=s*tau/(sum||1)}
+ for(let t=min;t<max;t++)if(n[t]<0.15){while(t+1<max&&n[t+1]<n[t])t++;const a=n[t-1],b=n[t],c=n[t+1],den=a-2*b+c;return sr/(t+(den?(a-c)/(2*den):0))}
+ return 0;
+}
+
+const $=s=>document.querySelector(s),view=$('#view');
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('sh_'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('sh_'+k,JSON.stringify(v))}catch{}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const slug=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+function parseLine(l){const out=[];const re=/\[([^\]:]+)(?::([\d.]+))?\]([^\[]*)/g;const lead=l.split('[')[0];if(lead)out.push({c:'',l:lead});let m;while((m=re.exec(l)))out.push({c:m[1],bars:+(m[2]||1),l:m[3]});return out}
+const SONGS=PD.map(([t,a,g,genre,lvl,bpm,meter,strum,secs])=>({id:slug(t),t,a,g,genre,lvl,bpm,meter,strum,capo:0,pd:true,sec:secs.map(([n,ls])=>({n,lines:ls.map(parseLine)}))}))
+.concat(HITS.map(([t,a,g,genre,lvl,bpm,strum,capo,secs])=>({id:slug(t),t,a,g,genre,lvl,bpm,meter:STRUMS[strum].p.length/2,strum,capo,sec:secs.map(([n,s])=>({n,bars:s.split(' ')}))})));
+/* pasted cifras: [C] inline or chords written above lyrics */
+const CH=/^[A-G][#b]?(m|maj|min|dim|aug|sus|add)?\d*(sus\d|add\d)?(\/[A-G][#b]?)?$/;
+function parsePaste(text){
+ const rows=text.replace(/\r/g,'').split('\n'),lines=[];
+ const isCh=r=>{const w=r.trim().split(/\s+/);return r.trim()&&w.every(x=>CH.test(x)||x==='|')};
+ for(let i=0;i<rows.length;i++){let r=rows[i];
+  if(isCh(r)){const pos=[...r.matchAll(/[^\s|]+/g)];let ly=(rows[i+1]!==undefined&&!isCh(rows[i+1]))?rows[++i]:'';
+   const width=pos[pos.length-1].index+1;ly=ly.padEnd(width);
+   for(let k=pos.length-1;k>=0;k--){const p=pos[k];ly=ly.slice(0,p.index)+'['+p[0]+']'+(ly.slice(p.index)||'   ')}r=ly}
+  if(r.trim())lines.push(parseLine(r.replace(/\[([^\]]*)\]/g,(m,c)=>CH.test(c)?m:'('+c+')')))}
+ return lines;
+}
+const mine=()=>store.get('mine',[]).map(m=>({id:m.id,t:m.t,a:m.a||'My song',g:'mine',genre:'Added by me',lvl:0,bpm:90,meter:4,strum:'island',capo:0,pd:true,custom:true,sec:[{n:'Song',lines:parsePaste(m.text)}]}));
+const all=()=>mine().concat(SONGS);
+
+/* ---------- sound (plucked-string synthesis) ---------- */
+let ac,master,cache={},live=[];
+function audio(){if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();master=ac.createDynamicsCompressor();master.connect(ac.destination)}if(ac.state!=='running')ac.resume();return ac}
+function pluck(midi){
+ if(cache[midi])return cache[midi];const sr=ac.sampleRate,f=midiHz(midi),N=Math.round(sr/f),b=ac.createBuffer(1,sr*2,sr),d=b.getChannelData(0),ring=new Float32Array(N);
+ let p=0;for(let i=0;i<N;i++){const w=Math.random()*2-1;p=p*0.4+w*0.6;ring[i]=p}
+ for(let i=0,j=0;i<d.length;i++){const nx=(j+1)%N;d[i]=ring[j];ring[j]=(ring[j]+ring[nx])*0.498;j=nx}
+ return cache[midi]=b;
+}
+function strum(name,dir,t,capo,gain=0.22){
+ const sh=shape(name);if(!sh)return;let notes=sh.map((f,i)=>f<0?null:TUNING[i]+f+capo).filter(x=>x!==null);
+ if(dir==='U')notes=notes.slice(-4).reverse();
+ live.forEach(s=>{try{s.g.gain.setTargetAtTime(0,t,0.03);s.n.stop(t+0.15)}catch{}});live=[];
+ notes.forEach((m,i)=>{const n=ac.createBufferSource(),g=ac.createGain();n.buffer=pluck(m);g.gain.value=gain*(dir==='U'?0.7:1);n.connect(g);g.connect(master);n.start(t+i*0.016);live.push({n,g})});
+}
+function click(t,hi){const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=hi?1500:1000;g.gain.setValueAtTime(0.25,t);g.gain.exponentialRampToValueAtTime(0.001,t+0.05);o.connect(g);g.connect(master);o.start(t);o.stop(t+0.06)}
+
+/* ---------- sequencer ---------- */
+let playing=null;
+function stop(){if(!playing)return;clearInterval(playing.timer);playing.ui.forEach(clearTimeout);live.forEach(s=>{try{s.n.stop()}catch{}});live=[];const cb=playing.onStop;playing=null;cb&&cb()}
+function play({bars,pattern,bpm,capo,loop,onSlot,onStop,onEnd,sound=true,countIn=true}){
+ stop();audio();const P=STRUMS[pattern].p,step=30/bpm,beats=P.length/2;
+ let t=ac.currentTime+0.15;if(countIn){for(let i=0;i<beats;i++)click(t+i*step*2,i===0);t+=beats*step*2}
+ let bi=0,si=0,left=0;const me=playing={ui:[],onStop,start:t};
+ const len=b=>Math.max(1,Math.round(P.length*(b.bars||1)));
+ const tick=()=>{while(playing===me&&t<ac.currentTime+0.3){
+   if(bi>=bars.length){if(loop){bi=0}else{clearInterval(me.timer);me.ui.push(setTimeout(()=>{if(playing===me){if(onEnd)me.onStop=null;stop();onEnd&&onEnd()}},(t-ac.currentTime)*1000+400));return}}
+   const b=bars[bi],n=len(b),s=si%P.length,d=P[s];
+   if(sound&&d!=='-')strum(b.c,d,t,capo);
+   const info={bi,s,c:b.c};me.ui.push(setTimeout(()=>onSlot&&onSlot(info),Math.max(0,(t-ac.currentTime)*1000)));
+   t+=step;si++;if(si>=n){si=0;bi++}}};
+ me.timer=setInterval(tick,50);tick();
+}
+
+/* ---------- shared UI ---------- */
+function diagram(name){
+ const sh=shape(name);if(!sh)return'';const pos=sh.filter(f=>f>0),hi=Math.max(0,...pos),base=hi>4?Math.min(...pos):1;
+ let s=`<svg viewBox="0 0 76 92" class="dg" role="img" aria-label="${esc(name)} chord: ${sh.map(f=>f<0?'x':f).join(' ')}">`;
+ for(let i=0;i<6;i++)s+=`<line x1="${13+i*10}" y1="18" x2="${13+i*10}" y2="82" class="gl"/>`;
+ for(let i=0;i<5;i++)s+=`<line x1="13" y1="${18+i*16}" x2="63" y2="${18+i*16}" class="gl" ${i===0&&base===1?'style="stroke-width:3.5"':''}/>`;
+ if(base>1)s+=`<text x="2" y="30" class="dt">${base}</text>`;
+ sh.forEach((f,i)=>{const x=13+i*10;if(f<0)s+=`<text x="${x}" y="11" class="dt" text-anchor="middle">×</text>`;else if(!f)s+=`<circle cx="${x}" cy="8" r="3" class="op"/>`;else s+=`<circle cx="${x}" cy="${10+(f-base+1)*16}" r="4.6" class="fd"/>`});
+ return s+'</svg>';
+}
+const chordCard=(c,capo=0)=>`<button class="cc" data-chord="${esc(c)}" data-capo="${capo}"><b>${esc(c)}</b>${diagram(c)}</button>`;
+const arrows=p=>`<div class="pat">${[...STRUMS[p].p].map((d,i)=>`<span class="${d==='-'?'rest':d}"><i>${d==='D'?'↓':d==='U'?'↑':'·'}</i><small>${i%2?'&':i/2+1}</small></span>`).join('')}</div>`;
+function lightArrow(root,s){root.querySelectorAll('.pat span').forEach((e,i)=>e.classList.toggle('on',i===s))}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-chord]');if(b){stop();audio();strum(b.dataset.chord,'D',ac.currentTime+0.02,+b.dataset.capo)}});
+
+/* ---------- songs ---------- */
+let filt='All',query='';
+function songsPage(){
+ const fav=store.get('fav',[]);
+ view.innerHTML=`<header><h1>Strum<em>House</em></h1><p>Play the songs you love.</p></header>
+ <input id="q" type="search" placeholder="Search songs or artists" value="${esc(query)}" aria-label="Search">
+ <div class="chips">${['All','Beginner','American','Brazilian','Saved','My songs'].map(f=>`<button class="${f===filt?'on':''}" data-f="${f}">${f}</button>`).join('')}</div>
+ <ul class="list" id="list"></ul><a class="btn ghost wide" href="#/add">+ Add your own cifra</a>`;
+ const draw=()=>{const q=slug(query);const l=all().filter(s=>(!q||slug(s.t+' '+s.a+' '+s.genre).includes(q))&&(filt==='All'||filt==='Beginner'&&s.lvl===1||filt==='American'&&s.g==='us'||filt==='Brazilian'&&s.g==='br'||filt==='Saved'&&fav.includes(s.id)||filt==='My songs'&&s.custom));
+  $('#list').innerHTML=l.map(s=>`<li><a href="#/song/${s.id}"><span class="art h${[...s.t].reduce((a,c)=>a+c.charCodeAt(0),0)%6}">${esc(s.t[0])}</span><span class="meta"><b>${esc(s.t)}</b><small>${esc(s.a)}</small></span><span class="tag">${s.custom?'Mine':s.lvl===1?'Easy':'Medium'}</span></a></li>`).join('')||'<li class="empty">No songs here yet.</li>'};
+ draw();$('#q').oninput=e=>{query=e.target.value;draw()};
+ view.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filt=b.dataset.f;songsPage()});
+}
+function addPage(){
+ view.innerHTML=`<a class="back" href="#/">‹ Songs</a><h2>Add a cifra</h2><p class="muted">Paste chords written above the words, or like [G]this. It stays on this device.</p>
+ <input id="nt" placeholder="Song title"><input id="na" placeholder="Artist"><textarea id="nx" rows="12" placeholder="G            D&#10;Your own words here"></textarea><button class="btn wide" id="sv">Save song</button><p id="er" class="muted" role="status"></p>`;
+ $('#sv').onclick=()=>{const t=$('#nt').value.trim(),text=$('#nx').value;if(!t||!parsePaste(text).some(l=>l.some(x=>x.c))){$('#er').textContent='Add a title and at least one chord.';return}
+  const m=store.get('mine',[]),id='my-'+Date.now();m.unshift({id,t,a:$('#na').value.trim(),text});store.set('mine',m);location.hash='#/song/'+id};
+}
+const rawChords=s=>s.sec.flatMap(x=>x.bars||x.lines.flatMap(l=>l.map(p=>p.c).filter(Boolean)));
+let st={};
+function songPage(id){
+ const s=all().find(x=>x.id===id);if(!s){location.hash='#/';return}
+ if(st.id!==id)st={id,shift:0,beg:store.get('beg',false),pat:null,bpm:s.bpm,sec:0};
+ const raw=rawChords(s),plan=st.beg?beginnerPlan(raw,s.capo):null;
+ const capo=plan?plan.capo:s.capo,shift=(plan?plan.shift:0)+st.shift;
+ const name=c=>{const t=transpose(c,shift);return st.beg?easyName(t):t};
+ const uses=[...new Set(raw.map(name))];
+ const pat=st.pat||(st.beg?(s.meter===3?'waltz3':'down4'):s.strum);
+ const fav=store.get('fav',[]),isFav=fav.includes(id);
+ let k=0;const bars=[];
+ const body=s.sec.map((sec,i)=>`<section><h3>${esc(sec.n)}</h3>`+(sec.bars?`<div class="bars">${sec.bars.map(c=>{bars.push({c:name(c),sec:i});return`<span data-b="${k++}">${esc(name(c))}</span>`}).join('')}</div>`
+  :sec.lines.map(l=>`<p class="ly">${l.map(p=>{if(!p.c)return`<span class="seg"><b>&nbsp;</b><u>${esc(p.l)}</u></span>`;bars.push({c:name(p.c),bars:p.bars,sec:i});return`<span class="seg" data-b="${k++}"><b>${esc(name(p.c))}</b><u>${esc(p.l)||'&nbsp;'}</u></span>`}).join('')}</p>`).join(''))+'</section>').join('');
+ view.innerHTML=`<a class="back" href="#/">‹ Songs</a>
+ <div class="title"><div><h2>${esc(s.t)}</h2><p class="muted">${esc(s.a)} · ${esc(s.genre)}</p></div><button id="fav" class="icon" aria-label="Save song" aria-pressed="${isFav}">${isFav?'★':'☆'}</button></div>
+ <div class="card row"><label class="sw"><input type="checkbox" id="beg" ${st.beg?'checked':''}><span></span>Beginner mode</label>
+  <div class="step"><button id="dn" aria-label="Key down">−</button><b>${st.shift>0?'+':''}${st.shift} key</b><button id="up" aria-label="Key up">+</button></div></div>
+ <p class="note">${capo?`Capo on fret ${capo}.`:'No capo.'}${st.beg?' Easier shapes and a simpler strum.':''}</p>
+ <div class="chords">${uses.map(c=>chordCard(c,capo)).join('')}</div>
+ <div class="card"><div class="row"><h3>Strumming</h3><select id="pat" aria-label="Strumming pattern">${Object.entries(STRUMS).filter(([,v])=>v.p.length===s.meter*2).map(([k,v])=>`<option value="${k}" ${k===pat?'selected':''}>${v.n}</option>`).join('')}</select></div>
+  ${arrows(pat)}<p class="muted">${STRUMS[pat].tip}</p>
+  <div class="row"><button class="btn ghost" id="hear">▶ Hear the pattern</button><a class="btn ghost" href="#/coach/${id}">Practice with coach</a></div></div>
+ ${body}
+ ${s.pd?'':`<div class="card"><p>This chart is a simplified practice version, without lyrics, because the song is under copyright. Compare it with a full cifra:</p><a class="btn ghost wide" target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent('cifra club '+s.t+' '+s.a)}">Find the full cifra ↗</a></div>`}
+ ${s.custom?'<button class="btn ghost wide" id="del">Delete this song</button>':''}
+ <div class="dock"><button class="btn" id="play">▶ Play along</button><label>Speed <input type="range" id="bpm" min="40" max="190" value="${st.bpm}"><b id="bv">${st.bpm}</b></label><button class="icon" id="scr" aria-pressed="${store.get('scr',true)}" aria-label="Auto-scroll">⇣</button></div>`;
+ const re=()=>{stop();const y=scrollY;songPage(id);scrollTo(0,y)};
+ $('#beg').onchange=e=>{st.beg=e.target.checked;st.pat=null;store.set('beg',st.beg);re()};
+ $('#up').onclick=()=>{st.shift=(st.shift+1)%12;re()};$('#dn').onclick=()=>{st.shift=(st.shift-1)%12;re()};
+ $('#pat').onchange=e=>{st.pat=e.target.value;re()};
+ $('#fav').onclick=()=>{store.set('fav',isFav?fav.filter(x=>x!==id):fav.concat(id));re()};
+ $('#bpm').oninput=e=>{st.bpm=+e.target.value;$('#bv').textContent=st.bpm;stop()};
+ $('#scr').onclick=e=>{const v=!store.get('scr',true);store.set('scr',v);e.target.setAttribute('aria-pressed',v)};
+ if($('#del'))$('#del').onclick=()=>{if(confirm('Delete this song?')){store.set('mine',store.get('mine',[]).filter(m=>m.id!==id));location.hash='#/'}};
+ const run=(btn,list,loop,follow)=>{if(btn.dataset.on){stop();return}stop();const txt=btn.textContent;btn.dataset.on=1;btn.textContent='■ Stop';let last=-1;
+  play({bars:list,pattern:pat,bpm:st.bpm,capo,loop,countIn:follow,onStop:()=>{delete btn.dataset.on;btn.textContent=txt;view.querySelectorAll('.on[data-b],.pat .on').forEach(e=>e.classList.remove('on'))},
+   onSlot:({bi,s:sl})=>{lightArrow(view,sl);if(follow&&bi!==last){last=bi;view.querySelectorAll('[data-b]').forEach(e=>e.classList.toggle('on',+e.dataset.b===bi));const el=view.querySelector(`[data-b="${bi}"]`);if(el&&store.get('scr',true))el.scrollIntoView({block:'center',behavior:'smooth'})}}})};
+ $('#hear').onclick=e=>run(e.target,[{c:bars[0].c}],true,false);
+ $('#play').onclick=e=>run(e.target,bars,false,true);
+}
+
+/* ---------- lessons ---------- */
+function learnPage(){
+ const done=store.get('done',[]);
+ view.innerHTML=`<header><h1>Learn</h1><p>Beginner path · ${done.length} of ${LESSONS.length} done</p></header><div class="bar"><i style="width:${done.length/LESSONS.length*100}%"></i></div>
+ <ul class="list">${LESSONS.map((l,i)=>`<li><a href="#/lesson/${i}"><span class="art h${i%6}">${done.includes(i)?'✓':i+1}</span><span class="meta"><b>${l[0]}</b><small>${l[2].length} exercises</small></span></a></li>`).join('')}</ul>`;
+}
+function lessonPage(i){
+ const l=LESSONS[i];if(!l){location.hash='#/learn';return}const[t,text,tasks,ch,pat]=l,done=store.get('done',[]);
+ view.innerHTML=`<a class="back" href="#/learn">‹ Lessons</a><h2>${t}</h2><p>${text}</p>
+ ${ch?`<div class="chords">${ch.map(c=>chordCard(c)).join('')}</div><div class="card">${arrows(pat)}<button class="btn ghost wide" id="ex">▶ Play the exercise</button></div>`:''}
+ <div class="card"><h3>Practice</h3>${tasks.map(x=>`<label class="chk"><input type="checkbox">${x}</label>`).join('')}</div>
+ <button class="btn wide" id="ok">${done.includes(i)?'Completed ✓':'Mark lesson complete'}</button>`;
+ if(ch)$('#ex').onclick=e=>{const b=e.target;if(b.dataset.on){stop();return}stop();b.dataset.on=1;b.textContent='■ Stop';play({bars:ch.map(c=>({c})),pattern:pat,bpm:70,capo:0,loop:true,onSlot:({s,c})=>{lightArrow(view,s);view.querySelectorAll('.cc').forEach(e=>e.classList.toggle('on',e.dataset.chord===c))},onStop:()=>{delete b.dataset.on;b.textContent='▶ Play the exercise'}})};
+ $('#ok').onclick=()=>{if(!done.includes(i))store.set('done',done.concat(i));location.hash=i+1<LESSONS.length?'#/lesson/'+(i+1):'#/learn'};
+}
+
+/* ---------- microphone ---------- */
+let mic=null;
+async function openMic(size,cb){
+ audio();const stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+ const src=ac.createMediaStreamSource(stream),node=ac.createScriptProcessor(size,1,1),mute=ac.createGain();mute.gain.value=0;
+ node.onaudioprocess=e=>cb(new Float32Array(e.inputBuffer.getChannelData(0)),e.playbackTime??ac.currentTime);
+ src.connect(node);node.connect(mute);mute.connect(ac.destination);
+ mic={close(){node.onaudioprocess=null;src.disconnect();node.disconnect();stream.getTracks().forEach(t=>t.stop());mic=null}};
+}
+const micError=()=>'I could not use the microphone. Allow it for this site in your browser settings, and open the app from its https web address.';
+
+/* ---------- coach ---------- */
+function coachPage(id){
+ const songs=all(),s=songs.find(x=>x.id===id)||songs.find(x=>x.id==='knockin-on-heaven-s-door');
+ const beg=store.get('beg',false),raw=rawChords(s),plan=beg?beginnerPlan(raw,s.capo):{capo:s.capo,shift:0};
+ const names=raw.slice(0,8).map(c=>beg?easyName(transpose(c,plan.shift)):c);
+ let pat=beg?(s.meter===3?'waltz3':'down4'):s.strum,bpm=Math.min(s.bpm,beg?70:100);
+ view.innerHTML=`<header><h1>Coach</h1><p>Play, and it listens to your timing and chords.</p></header>
+ <select id="cs" aria-label="Song">${songs.map(x=>`<option value="${x.id}" ${x.id===s.id?'selected':''}>${esc(x.t)}</option>`).join('')}</select>
+ <div class="card"><p class="note">${plan.capo?`Capo on fret ${plan.capo}. `:''}${bpm} BPM, ${STRUMS[pat].n}</p>${arrows(pat)}<div class="now" id="now">${esc(names[0])}</div><p class="muted" id="nx">Tune first. Headphones help.</p>
+ <button class="btn wide" id="go">● Start a take</button></div><div id="res" role="status"></div>
+ <div class="chords">${[...new Set(names)].map(c=>chordCard(c,plan.capo)).join('')}</div>`;
+ $('#cs').onchange=e=>location.hash='#/coach/'+e.target.value;
+ $('#go').onclick=async e=>{const b=e.target;if(mic){stop();return}
+  const chunks=[];let t0=null;
+  try{await openMic(4096,d=>{if(t0===null)t0=ac.currentTime-d.length/ac.sampleRate;chunks.push(d)})}catch{$('#res').innerHTML=`<div class="card">${micError()}</div>`;return}
+  if(!b.isConnected){mic.close();return}
+  b.textContent='■ Cancel';$('#res').innerHTML='';
+  const bars=names.map(c=>({c})),P=STRUMS[pat].p,step=30/bpm;let start,off;
+  play({bars,pattern:pat,bpm,capo:plan.capo,sound:false,
+   onSlot:({s:sl,bi})=>{lightArrow(view,sl);$('#now').textContent=names[bi];$('#nx').textContent=names[bi+1]?'Next: '+names[bi+1]:'Last bar'},
+   onStop:()=>{mic&&mic.close();b.textContent='● Start a take';$('#nx').textContent='Take cancelled.'},
+   onEnd:()=>{mic&&mic.close();b.textContent='● Start a take';$('#nx').textContent='Done.';
+    const n=chunks.reduce((a,c)=>a+c.length,0),x=new Float32Array(n);let o=0;for(const c of chunks){x.set(c,o);o+=c.length}
+    off=start-(t0??start);const expected=[],bl=[];
+    bars.forEach((bar,i)=>{const bt=off+i*P.length*step;bl.push({t0:bt,t1:bt+P.length*step,chord:transpose(bar.c,plan.capo)});[...P].forEach((d,j)=>{if(d!=='-')expected.push({t:bt+j*step,dir:d})})});
+    report(gradeTake(x,ac.sampleRate,expected,bl),plan.capo)}});
+  start=playing.start;
+ };
+}
+function report(r,capo){
+ if(r.silent){$('#res').innerHTML='<div class="card">I barely heard any strums. Move closer to the device and try again.</div>';return}
+ const rhythm=Math.round(100*r.hit/r.total*Math.max(0.4,1-r.extra/r.total*0.5));
+ const good=[],fix=[];
+ if(r.hit/r.total>0.85)good.push('You landed almost every strum in the pattern.');else fix.push(`${r.total-r.hit} of ${r.total} strums were missing or off the beat. Slow down and count out loud.`);
+ if(r.jitter<0.045&&r.hit>4)good.push('Your timing was even.');else if(r.jitter>=0.045)fix.push('Your spacing was uneven. Keep your hand swinging even on silent spots.');
+ if(r.drift<-0.05)fix.push('You sped up as you went.');if(r.drift>0.05)fix.push('You slowed down toward the end.');
+ if(r.extra>r.total*0.2)fix.push('I heard extra strums. Let your hand pass the strings without touching on the rests.');
+ for(const[c,v]of Object.entries(r.chords)){const shown=transpose(c,-capo);if(v.ok/v.total>=0.7)good.push(`${shown} sounded right.`);else{const h=Object.entries(v.heard).sort((a,b)=>b[1]-a[1])[0];fix.push(`${shown} did not sound clean${h&&transpose(h[0],-capo)!==shown?` (closer to ${transpose(h[0],-capo)})`:''}. Pick each string alone and check for buzzes.`)}}
+ $('#res').innerHTML=`<div class="card"><div class="score">${rhythm}<small>rhythm score</small></div>${good.length?`<h3>Doing well</h3><ul>${good.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${fix.length?`<h3>Work on</h3><ul>${fix.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<p class="muted">Estimates from your mic. It cannot tell a downstroke from an upstroke.</p></div>`;
+}
+
+/* ---------- tuner ---------- */
+function tunerPage(){
+ view.innerHTML=`<header><h1>Tuner</h1><p>Pluck one string at a time.</p></header>
+ <div class="card tuner"><div class="now" id="tn">–</div><div class="meter"><i id="nd"></i></div><p id="th" class="muted" role="status">Tap start and allow the microphone.</p><button class="btn wide" id="go">Start tuner</button></div>
+ <p class="muted">Or tune by ear:</p><div class="strings">${TUNING.map(m=>`<button data-m="${m}">${NOTES[m%12]}<small>${m}</small></button>`).join('')}</div>`;
+ view.querySelectorAll('.strings small').forEach((e,i)=>e.textContent=['6th','5th','4th','3rd','2nd','1st'][i]);
+ view.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{audio();const n=ac.createBufferSource();n.buffer=pluck(+b.dataset.m);n.connect(master);n.start()});
+ $('#go').onclick=async e=>{if(mic){mic.close();e.target.textContent='Start tuner';return}
+  try{await openMic(4096,d=>{const f=pitch(d,ac.sampleRate);if(!f||!$('#nd'))return;const m=69+12*Math.log2(f/440);const t=TUNING.reduce((a,b)=>Math.abs(b-m)<Math.abs(a-m)?b:a);const c=(m-t)*100;
+   $('#tn').textContent=NOTES[t%12];$('#nd').style.left=50+Math.max(-50,Math.min(50,c))+'%';const ok=Math.abs(c)<6;$('#th').textContent=ok?'In tune ✓':c<0?'Too low: tighten the string':'Too high: loosen the string';$('.tuner').classList.toggle('good',ok)});e.target.textContent='Stop tuner'}catch{$('#th').textContent=micError()}};
+}
+
+function route(){
+ stop();mic&&mic.close();const[,p,a]=location.hash.split('/');
+ ({song:()=>songPage(a),add:addPage,learn:learnPage,lesson:()=>lessonPage(+a),coach:()=>coachPage(a),tuner:tunerPage}[p]||songsPage)();
+ const tab={learn:'learn',lesson:'learn',coach:'coach',tuner:'tuner'}[p]||'';
+ document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('on',x.dataset.t===tab));
+ document.body.classList.toggle('insong',p==='song');scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+</script></body></html>
